@@ -1,0 +1,36 @@
+.container {
+  display: flex;
+  padding: 0;
+  gap: 10px;
+  list-style: none;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.container-button {
+  display: flex;
+  padding: 0;
+  gap: 10px;
+  list-style: none;
+  align-items: flex-start;
+  justify-content: center;
+  width: 50%;
+}
+
+.container-List {
+  display: flex;
+  padding: 0;
+  gap: 10px;
+  list-style: none;
+  align-items: flex-start;
+  justify-content: center;
+  width: 50%;
+}
+
+#lista {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  gap: 10px;
+  list-style: none;
+}
