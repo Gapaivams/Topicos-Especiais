@@ -1,0 +1,1 @@
+Escrita gerada aleatoriamente para teste do readFile do module fs;
